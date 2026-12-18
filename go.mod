@@ -10,7 +10,7 @@ require (
 	github.com/argoproj/argo-cd/v3 v3.6.1
 	github.com/argoproj/pkg v0.13.7-0.20250305113207-cbc37dc61de5
 	github.com/crossplane/crossplane-runtime/v2 v2.5.0
-	github.com/crossplane/crossplane/apis/v2 v2.5.0-rc.0.0.20261029180807-76a72bee8a19
+	github.com/crossplane/crossplane/apis/v2 v2.6.0-rc.0
 	github.com/golang-jwt/jwt/v4 v4.5.2
 	github.com/google/go-cmp v0.7.0
 	github.com/pkg/errors v0.9.1
